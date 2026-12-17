@@ -12,3 +12,5 @@ Numeric comparison via subtraction-free greater/less checks avoids string
 ordering pitfalls (for example 2 before 10) and handles negative ids.
 No dependencies, no extra output, and no trailing newline beyond what
 the JSON writer emits, so stdout stays machine-readable.
+
+Validated locally before submission.
